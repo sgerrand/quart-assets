@@ -4,6 +4,14 @@ All notable changes to this project will be documented in this file. See [Keep a
 CHANGELOG](http://keepachangelog.com/) for how to update this file. This project
 adheres to [Semantic Versioning](http://semver.org/).
 
+## [1.1.1](https://github.com/sgerrand/quart-assets/compare/v1.1.0...v1.1.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** Bump docutils from 0.23 to 0.23.1 ([#187](https://github.com/sgerrand/quart-assets/issues/187)) ([4d07c0c](https://github.com/sgerrand/quart-assets/commit/4d07c0c14d3e37a26aba1bf0b9e62522495e9fb4))
+* **deps:** Bump filelock from 4.2.7 to 4.3.0 ([#185](https://github.com/sgerrand/quart-assets/issues/185)) ([d232fa4](https://github.com/sgerrand/quart-assets/commit/d232fa41cfec10381b675b0d01b67274bc3cbf95))
+
 ## [1.1.0](https://github.com/sgerrand/quart-assets/compare/v1.0.0...v1.1.0) (2026-11-19)
 
 
